@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "description": "Library Membership & Fine Payment Management System - Full Stack MERN Web Application",
   "scripts": {
+    "start": "node backend/server.js",
+    "build": "cd backend && npm install && cd ../frontend && npm install && npm run build",
     "dev": "npm run server:dev",
     "server": "cd backend && npm start",
     "server:dev": "cd backend && npm run dev",
